@@ -23,7 +23,7 @@ https://vb-audio.com/Cable/index.htm
 - Simply follow the instructions on the image in the numbered order:
 ![step2](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/47838a05-ad6d-4a94-86f5-82859e38cd78)
 
-**Congrats! You are now ready to Host! :)
+**Congrats! You are now ready to Host! :)**
 
 ## IMPORTANT NOTE
 If you have other applications that you wish to prevent from sending their Audio to client(s), simply open Audio Mixer and use the same Output Device as ChilloutVR on these other running applications.
