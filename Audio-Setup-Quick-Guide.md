@@ -5,11 +5,12 @@ https://vb-audio.com/Cable/index.htm
 
 ## Step 2
 
-- Click on 'Click me!'
 ![step01](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/9a7fa1d5-ffbf-407b-8f87-2a982717cd03)
 
+- Click on 'Click me!'
 - Then Click and Button '1.' (Audio Mixer)
 - This will Open the Audio Mixer on your Desktop.
+![Step02](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/26bd7d9e-8f52-41c4-8e2f-b7fc31b80555)
 
 ## Step 3
 - Pay close attention to the device that is currently used as Output at the top.
@@ -26,3 +27,4 @@ https://vb-audio.com/Cable/index.htm
 
 ## IMPORTANT NOTE
 If you have other applications that you wish to prevent from sending their Audio to client(s), simply open Audio Mixer and use the same Output Device as ChilloutVR on these other running applications.
+
