@@ -21,7 +21,7 @@ https://vb-audio.com/Cable/index.htm
 ![step1](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/4888811d-9336-45d1-b87e-73598e677b0c)
 
 ## Step 4
-- Click Button '2.' from **Step 1's last image**
+- Click Button '2.' () from **Step 1's last image**
 - This will open the recording Audio Devices window on your Desktop.
 - Simply follow the instructions on the image in the numbered order:
 ![step2](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/47838a05-ad6d-4a94-86f5-82859e38cd78)
