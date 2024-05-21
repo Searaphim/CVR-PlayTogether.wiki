@@ -1,10 +1,7 @@
 ## Step 1
 
 Download and **install** VBCable Driver Pack for Windows from their Website: 
-a[href^="http://"], a[href^="https://"] {
-    target-new: tab;
-}
-[https://vb-audio.com/Cable/index.htm](https://vb-audio.com/Cable/index.htm)
+https://vb-audio.com/Cable/index.htm
 
 ## Step 2
 
