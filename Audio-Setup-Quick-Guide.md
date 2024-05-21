@@ -1,11 +1,10 @@
 ## Step 1
-![step01](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/004c14d8-08b5-4ed4-b1d0-f3774ff7ec06)
-
 
 Download and **install** VBCable Driver Pack for Windows from their Website: 
 https://vb-audio.com/Cable/index.htm
 
 ## Step 2
+
 - Click on 'Click me!'
 ![step01](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/9a7fa1d5-ffbf-407b-8f87-2a982717cd03)
 
