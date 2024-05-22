@@ -1,3 +1,4 @@
+You only need to do this once if you want to Host
 ## Step 1
 
 ![step01](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/9a7fa1d5-ffbf-407b-8f87-2a982717cd03)
@@ -29,5 +30,5 @@ https://vb-audio.com/Cable/index.htm
 **Congrats! You are now ready to Host! :)**
 
 ## IMPORTANT NOTE
-If you have other applications that you wish to prevent from sending their Audio to client(s), simply open Audio Mixer and use the same Output Device as ChilloutVR on these other running applications.
+If you have other applications that you wish to prevent from sending their Audio to client(s), simply open Audio Mixer and use the same Output Device as ChilloutVR on those.
 
