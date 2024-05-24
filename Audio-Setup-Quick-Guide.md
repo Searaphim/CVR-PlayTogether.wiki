@@ -27,6 +27,12 @@ https://vb-audio.com/Cable/index.htm
 - Simply follow the instructions on the image in the numbered order:
 ![step2](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/47838a05-ad6d-4a94-86f5-82859e38cd78)
 
+## Step 5 (Optional but advised)
+- This step is to undo annoying changes that installing VBCable does.
+- Make sure your Playback and Recording device from Step 1 are both set as Default Device AND Default Communications Device.
+  ( If the both options aren't there when you right click the device then you're good c: )
+<img width="593" alt="cvrpt-audio-setup-edit" src="https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/4e84a315-e910-4291-8603-62307617deb2">
+
 **Congrats! You are now ready to Host! :)**
 
 ## IMPORTANT NOTE
