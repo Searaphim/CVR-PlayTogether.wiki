@@ -9,6 +9,8 @@ You can verify that all controllers are properly detected via Windows' "Game Con
 * Press the Windows Key
 * Type in: game controllers
 * Click "Set up USB game controllers"
+* Check that all controllers are present in the list.
+* Select and Click Properties and try to see if it responds in the "Test" tab. (Do that for each detected controller in the list)
 
 While controllers should be properly detected by the Host PC, further configuration may still be required on a per application basis.
 (Example, with RetroArch you still need to configure inputs for each player/controller inside the application)
