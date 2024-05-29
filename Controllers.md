@@ -1,0 +1,16 @@
+VR Controllers are currently not supported. (Support will be added in the future)
+
+Any commonly used Gamepad compatible with Windows should work (PS4, Xbox, etc.) If it doesn't you may need to emulate it into one of those. 
+
+Ideally everyone should have their controller already connected to their PC before starting a game session to avoid issues.
+- If a client's controller isn't detected due to not being connected or otherwise simply make sure it is and restart moonlight. 
+
+You can verify that all controllers are properly detected via Windows' "Game Controllers" menu.
+* Press the Windows Key
+* Type in: game controllers
+* Click "Set up USB game controllers"
+
+While controllers should be properly detected by the Host PC, further configuration may still be required on a per application basis.
+(Example, with RetroArch you still need to configure inputs for each player/controller inside the application)
+
+
