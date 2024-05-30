@@ -9,7 +9,18 @@
 
 Hosting
 ===========
+* Take notice of the different options available in the Host's 'Config' page. Make changes if needed.
+* Click 'Host' to start hosting and simply follow the instructions displayed in-game
 * Share your 'Lobby Code' with the player you wish to play with
-* If they typed it correctly they will get a pairing code that they must share with you
-* Press 'Friend Pairing' to enter the code and authorize the player's connection
-* 
+* If they typed it correctly and connection succeeds they will get a 4 digit pairing pin that they must share with you
+* If it keeps failing, see this page for help: [Wiki - Networking](https://github.com/Searaphim/CVR-PlayTogether/wiki/Networking)
+* Press 'Friend Pairing' to enter the pin and authorize the player's connection
+* Now simply wait for a player to join the game for it to launch
+
+Joining Host
+===========
+* Click 'Connect to Lobby' and wait for the Host to be ready to give you their 'Lobby Code'
+* Enter their lobby code using the on-screen numpad and click the button filled with the code to attempt a connection
+* If the connection succeeded, you will receive a 4 digit pairing pin that you must share with the Host
+* If pairing authorization succeeded (on both ends) you can now Join the game session by clicking 'Join Game'
+
