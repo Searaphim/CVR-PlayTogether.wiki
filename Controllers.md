@@ -1,6 +1,6 @@
 **VR Controllers are currently not supported. (Support will be added in the future)**
 
-The mod currently depends on the [ViGemBus Driver](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0) being installed on your system.
+The mod currently depends on the [ViGemBus Driver](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0) being installed on your system. Host & Client
 
 Any commonly used Gamepad compatible with Windows should work (PS4, Xbox, etc.) If it doesn't you may need to emulate it into one of those. 
 
