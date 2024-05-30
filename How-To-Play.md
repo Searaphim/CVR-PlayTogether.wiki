@@ -24,3 +24,6 @@ Joining Host
 * If the connection succeeded, you will receive a 4 digit pairing pin that you must share with the Host
 * If pairing authorization succeeded (on both ends) you can now Join the game session by clicking 'Join Game'
 
+Questions, Issues, Feedback, etc.
+===========
+Feel free to join the [Discord!](https://discord.gg/xmSjEEqTw8)
