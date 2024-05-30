@@ -1,1 +1,1 @@
-TODO
+* Make sure you have MelonLoader v0.6.1 [installed](https://melonwiki.xyz/#/?id=requirements) on ChilloutVR
