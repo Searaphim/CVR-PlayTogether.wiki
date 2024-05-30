@@ -5,10 +5,10 @@ Any commonly used Gamepad compatible with Windows should work (PS4, Xbox, etc.) 
 Ideally everyone should have their controller already connected to their PC before starting a game session to avoid issues.
 - If a client's controller isn't detected due to not being connected or otherwise simply make sure it is and restart moonlight. 
 
-You can verify that all controllers are properly detected via Windows' "Game Controllers" menu.
-* Press the Windows Key
-* Type in: game controllers
-* Click "Set up USB game controllers"
+You can verify that all controllers are properly detected via the CVR-PlayTogether Mod menu.
+* In the 'Game Hosting' section: Click 'Config'
+* In the 'Controllers' section: Click 'Game Controllers'
+* A new window pops up on your Desktop.
 * Check that all controllers are present in the list.
 * Select and Click Properties and try to see if it responds in the "Test" tab. (Do that for each detected controller in the list)
 
