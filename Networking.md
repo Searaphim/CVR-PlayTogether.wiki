@@ -1,7 +1,8 @@
 Port Forwarding
 ==============
 The following ports need to be open. (Ensure they are open on the router/modem and firewall)
-This is only required if UPNP doesn't work and you are not using a VLAN solution such as ZeroTier. Some ISPs will block these ports regardless, if contacting them to open them up or you don't have router access then a VLAN/VPN (ZeroTier, Tailscale, Wireguard, etc.) solution is worth trying. You can also try Steam Remote Play Together or Parsec.
+
+**This is only required if UPNP doesn't work and you are not using a VLAN solution** such as ZeroTier. Some ISPs will block these ports regardless, if contacting them to open them up or you don't have router access then a VLAN/VPN (ZeroTier, Tailscale, Wireguard, etc.) solution is worth trying. You can also try Steam Remote Play Together or Parsec.
 
 `TCP | 47984 |`
 
