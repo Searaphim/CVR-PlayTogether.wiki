@@ -7,6 +7,8 @@
 * Open the Quick Menu and click the Star Icon that corresponds to this mod. (I will make my own icon at one point)
 <img width="344" alt="modmenu" src="https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/0b03870c-e668-492c-ac10-e77c3896d087">
 
+* Currently only 2 players is supported. Support for more will be added as the project grows.
+
 Hosting
 ===========
 * Take notice of the different options available in the Host's 'Config' page. Make changes if needed.
