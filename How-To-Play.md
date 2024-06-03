@@ -1,8 +1,6 @@
 
 * At least one person must spawn the [CVRPlayTogether](https://github.com/Searaphim/CCK-PlayTogether) prop in the World you're in.
 * You can search for the prop 'CVRPlayTogether' by clicking the SEARCH button in the game's Big Menu.
-
-`You can also upload your own and/or edit it to your liking: ` [Here](https://github.com/Searaphim/CCK-PlayTogether)
 * Click on the prop to Enable it. (Don't worry, only you can see this. Everyone will only see their own Desktop)
 * Open the Quick Menu and click the Star Icon that corresponds to this mod. (I will make my own icon at one point)
 <img width="344" alt="modmenu" src="https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/0b03870c-e668-492c-ac10-e77c3896d087">
