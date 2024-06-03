@@ -1,4 +1,7 @@
 You only need to do this once if you want to Host
+## Step 0
+- Before proceeding, make sure that your audio and microphone are working properly in-game. 
+
 ## Step 1
 
 ![step01](https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/9a7fa1d5-ffbf-407b-8f87-2a982717cd03)
@@ -30,7 +33,8 @@ https://vb-audio.com/Cable/index.htm
 ## Step 5 (Optional but advised)
 - This step is to undo annoying changes that installing VBCable does.
 - Make sure your Playback and Recording device from Step 1 are both set as Default Device AND Default Communications Device.
-  ( If the both options aren't there when you right click the device then you're good c: )
+  Alternatively you can also use the devices you typically use out of VR as defaults if you know them.
+  ( If both options aren't there when you right click the device then you're good c: )
 <img width="593" alt="cvrpt-audio-setup-edit" src="https://github.com/Searaphim/CVR-PlayTogether/assets/10776555/4e84a315-e910-4291-8603-62307617deb2">
 
 **Congrats! You are now ready to Host! :)**
