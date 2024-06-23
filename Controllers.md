@@ -5,6 +5,7 @@ The mod currently depends on the [ViGemBus Driver](https://github.com/nefarius/V
 Any commonly used Gamepad compatible with Windows should work (PS4, Xbox, etc.) If it doesn't you may need to emulate it into one of those. 
 
 Ideally everyone should have their controller already connected to their PC before starting a game session to avoid issues.
+- Controller inputs are only shared with the Host if Windows is focused on Moonlight (Click on it)
 - If a client's controller isn't detected due to not being connected or otherwise simply make sure it is and restart the game session.
 
 You can verify that all controllers are properly detected via the CVR-PlayTogether Mod menu.
